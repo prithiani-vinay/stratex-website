@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Stratex is a Mumbai-based technology consulting firm specializing in Salesforce implementations and AI-led digital transformation. Global delivery, India expertise.">
+<meta name="description" content="Stratex is a business-first, AI-led Salesforce consultancy. We run your CRM like a product, not a project — built around your users and measured by adoption and ROI. Mumbai-based, delivering globally.">
 <meta name="theme-color" content="#0C1A35">
 <title>Stratex Technologies LLP — Strategy × Execution</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -345,6 +345,69 @@ nav {
 }
 .why-card p { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.7; }
 
+
+/* ── Problem list ── */
+.fail-list { list-style: none; display: flex; flex-direction: column; gap: 22px; margin-top: 8px; }
+.fail-list li { padding-left: 28px; position: relative; }
+.fail-list li::before {
+  content: '×'; position: absolute; left: 0; top: -2px;
+  color: var(--terra); font-weight: 700; font-size: 18px;
+}
+.fail-list h4 { font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+.fail-list p { font-size: 14px; color: var(--slate); line-height: 1.65; }
+
+/* ── Approach: CRM as a product ── */
+#approach { background: var(--white); }
+.compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 48px; }
+.compare-col { border: 1.5px solid rgba(12,26,53,0.1); border-radius: 8px; padding: 32px 28px; }
+.compare-col--product { border-color: var(--terra); box-shadow: 0 4px 24px rgba(184,92,56,0.08); }
+.compare-col h3 {
+  font-size: 13px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--slate); margin-bottom: 20px;
+}
+.compare-col--product h3 { color: var(--terra); }
+.compare-col ul { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+.compare-col li { font-size: 14px; line-height: 1.6; color: var(--slate); padding-left: 22px; position: relative; }
+.compare-col li::before { content: '–'; position: absolute; left: 0; color: rgba(12,26,53,0.3); }
+.compare-col--product li { color: var(--navy); }
+.compare-col--product li::before { content: '✓'; color: var(--terra); font-weight: 700; }
+.approach-sub {
+  font-size: 13px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--navy-mid); margin: 0;
+}
+.approach-split { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; margin-top: 72px; }
+
+/* ── AI in action / industries / results ── */
+#ai { background: var(--white); }
+#industries { background: var(--sand); }
+#industries .engagement-card { background: var(--white); }
+#results { background: var(--white); }
+.grid-3 { grid-template-columns: repeat(3, 1fr) !important; }
+.card-feature { grid-column: span 2; }
+.card-list { list-style: none; display: flex; flex-direction: column; gap: 6px; margin-top: 14px; }
+.card-list li { font-size: 13px; color: var(--navy-mid); line-height: 1.5; display: flex; gap: 10px; }
+.card-list li::before { content: '→'; color: var(--terra); font-size: 12px; flex-shrink: 0; }
+.services-note { font-size: 13px; color: var(--slate); line-height: 1.7; margin-top: 28px; max-width: 860px; }
+.services-note strong { color: var(--navy); }
+.impact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 48px; }
+.impact-card { background: var(--sand); border-radius: 8px; padding: 28px 24px; }
+.impact-num { font-size: 30px; font-weight: 700; color: var(--terra); letter-spacing: -0.02em; line-height: 1.1; margin-bottom: 8px; }
+.impact-card h4 { font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+.impact-card p { font-size: 13px; color: var(--slate); line-height: 1.6; }
+.impact-client { display: block; margin-top: 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--navy-mid); }
+.section-cta { margin-top: 40px; }
+@media (max-width: 960px) {
+  .impact-grid { grid-template-columns: 1fr 1fr; }
+  .grid-3 { grid-template-columns: 1fr 1fr !important; }
+}
+@media (max-width: 760px) {
+  .compare-grid, .approach-split { grid-template-columns: 1fr; gap: 32px; }
+  .card-feature { grid-column: auto; }
+}
+@media (max-width: 480px) {
+  .impact-grid, .grid-3 { grid-template-columns: 1fr !important; }
+}
+
 /* ── Engagement models ── */
 #engagement { background: var(--white); }
 .engagement-grid {
@@ -558,8 +621,9 @@ footer {
     </svg>
   </a>
   <ul class="nav-links">
-    <li><a href="#about">About</a></li>
+    <li><a href="#approach">Approach</a></li>
     <li><a href="#services">Services</a></li>
+    <li><a href="#industries">Industries</a></li>
     <li><a href="#why">Why Stratex</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -572,7 +636,7 @@ footer {
     <polyline points="100,680 400,60 700,680" fill="none" stroke="#B85C38" stroke-width="3"/>
   </svg>
 
-  <p class="hero-kicker">Mumbai · Global Delivery</p>
+  <p class="hero-kicker">Salesforce Consulting · Mumbai · Global Delivery</p>
 
   <div class="hero-wordmark">
     <svg viewBox="0 0 378 100" width="340" height="90" xmlns="http://www.w3.org/2000/svg" aria-label="Stratex">
@@ -585,19 +649,19 @@ footer {
   </div>
 
   <h1 class="hero-headline">
-    Business-first.<br><em>AI-led.</em> Salesforce execution.
+    Your CRM is a product.<br><em>We run it like one.</em>
   </h1>
   <p class="hero-sub">
-    We help organisations worldwide derive measurable value from Salesforce — combining top-tier consulting pedigree with hands-on delivery across every sector.
+    Business-first, AI-led Salesforce — designed around how your teams actually work, and measured by adoption and ROI, not by go-live.
   </p>
   <div class="hero-actions">
-    <a href="#services" class="btn-primary">Explore Services</a>
+    <a href="#approach" class="btn-primary">See How We Work</a>
     <a href="#contact" class="btn-ghost">Talk to Us</a>
   </div>
   <div class="hero-badges">
-    <span class="hero-badge"><span class="dot"></span>Salesforce Experts</span>
-    <span class="hero-badge"><span class="dot"></span>AI-led Delivery</span>
-    <span class="hero-badge"><span class="dot"></span>Global Reach</span>
+    <span class="hero-badge"><span class="dot"></span>Founder-led delivery</span>
+    <span class="hero-badge"><span class="dot"></span>AI across the value chain</span>
+    <span class="hero-badge"><span class="dot"></span>Adoption tracked from day one</span>
   </div>
 </section>
 
@@ -615,59 +679,66 @@ footer {
   </div>
 </div>
 
-<!-- ABOUT -->
+<!-- THE PROBLEM -->
 <section id="about" class="section">
   <div class="section-inner">
-    <div class="section-kicker">About Stratex</div>
-    <h2 class="section-title">Strategy + Execution.<br>That's the name. That's the promise.</h2>
+    <div class="section-kicker">The Problem</div>
+    <h2 class="section-title">Most CRM implementations don't fail<br>because of technology.</h2>
 
     <div class="about-grid">
       <div>
-        <p class="section-lead" style="margin-bottom:28px;">
-          Stratex is a technology consulting firm specialising in Enterprise SaaS. Our team brings experience from BCG, Deloitte Digital, Tata Group, and Salesforce — delivering the rigour of top-tier consulting with the agility of a focused partner.
+        <p class="section-lead" style="margin-bottom:32px;">
+          Salesforce can do almost anything. The trouble is what happens around it.
         </p>
-        <p style="font-size:14px;color:var(--slate);line-height:1.75;margin-bottom:28px;">
-          Headquartered in Mumbai, we serve clients globally — from ISVs and systems integrators seeking a trusted India delivery partner, to enterprises running Salesforce transformations across markets.
-        </p>
-        <div class="about-sectors">
-          <span class="sector-tag">Insurance & FS</span>
-          <span class="sector-tag">Education & EdTech</span>
-          <span class="sector-tag">SaaS & B2B</span>
-          <span class="sector-tag">E-commerce</span>
-          <span class="sector-tag">Government</span>
-          <span class="sector-tag">Real Estate</span>
-        </div>
+        <ul class="fail-list">
+          <li>
+            <h4>Unclear business goals</h4>
+            <p>The project starts with a feature list instead of the business outcomes it should move.</p>
+          </li>
+          <li>
+            <h4>Processes replicated, not reimagined</h4>
+            <p>Existing inefficiencies get digitised instead of redesigned.</p>
+          </li>
+          <li>
+            <h4>Adoption is an afterthought</h4>
+            <p>The system is built around the data management wants, not around how users will work in it.</p>
+          </li>
+          <li>
+            <h4>AI without a business case</h4>
+            <p>Teams experiment with AI that isn't tied to any measurable result.</p>
+          </li>
+        </ul>
       </div>
 
       <div>
-        <p style="font-size:13px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--navy-mid);margin-bottom:20px;">How We Work</p>
+        <p style="font-size:13px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--navy-mid);margin-bottom:20px;">What we do instead</p>
         <div class="how-steps">
           <div class="how-step">
             <span class="step-num">01</span>
             <div class="step-content">
-              <h4>Business-first discovery</h4>
-              <p>Clarify outcomes, KPIs, and adoption targets before a line of config is written.</p>
+              <h4>Define the objective</h4>
+              <p>Agree the outcomes, KPIs and adoption targets before a line of configuration is written.</p>
             </div>
           </div>
           <div class="how-step">
             <span class="step-num">02</span>
             <div class="step-content">
-              <h4>Rapid, fixed-scope launches</h4>
-              <p>Quick-Start blueprints on Sales Cloud and Service Cloud — set up right from day one.</p>
+              <h4>Design the process</h4>
+              <p>Redesign the workflow around how your teams sell and serve — then build it.</p>
             </div>
           </div>
           <div class="how-step">
             <span class="step-num">03</span>
             <div class="step-content">
-              <h4>AI-assisted delivery</h4>
-              <p>Better data quality, intelligent automation, and forecast-ready pipelines.</p>
+              <h4>Drive user adoption</h4>
+              <p>Design with the people who use the system every day, and make their work easier, not longer.</p>
             </div>
           </div>
           <div class="how-step">
             <span class="step-num">04</span>
             <div class="step-content">
-              <h4>Operate & scale</h4>
-              <p>Managed services and admin-as-a-service so your team keeps shipping.</p>
+              <h4>Measure the impact</h4>
+              <p>Track usage and business results after go-live, and apply AI only where it moves a number.</p>
             </div>
           </div>
         </div>
@@ -676,12 +747,94 @@ footer {
   </div>
 </section>
 
-<!-- PEAK DIVIDER -->
-<div class="peak-divider" aria-hidden="true">
-  <svg viewBox="0 0 80 28" width="60" height="21" xmlns="http://www.w3.org/2000/svg">
-    <polyline points="4,24 40,4 76,24" fill="none" stroke="#B85C38" stroke-width="3" stroke-linejoin="miter"/>
-  </svg>
-</div>
+<!-- APPROACH -->
+<section id="approach" class="section">
+  <div class="section-inner">
+    <div class="section-kicker">Our Approach</div>
+    <h2 class="section-title">A product, not a project.</h2>
+    <p class="section-lead">Most partners hand over at go-live. That's where we think the real work starts — so we run your CRM the way great teams run a product.</p>
+
+    <div class="compare-grid">
+      <div class="compare-col">
+        <h3>CRM as a project</h3>
+        <ul>
+          <li>Starts with a feature list</li>
+          <li>Existing processes digitised as they are</li>
+          <li>Users see the system for the first time at UAT</li>
+          <li>One big-bang launch after months of build</li>
+          <li>Success means "it went live"</li>
+          <li>The partner leaves; the system slowly decays</li>
+        </ul>
+      </div>
+      <div class="compare-col compare-col--product">
+        <h3>CRM as a product</h3>
+        <ul>
+          <li>Starts with business outcomes and KPIs</li>
+          <li>Processes redesigned around how your teams actually work</li>
+          <li>Users click through a prototype while requirements are still being written</li>
+          <li>Modular go-lives, with value in weeks</li>
+          <li>Success means people use it and the numbers move</li>
+          <li>A living roadmap and regular releases after go-live</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="approach-split">
+      <div>
+        <p class="approach-sub">Before go-live</p>
+        <div class="how-steps" style="margin-top:24px;">
+          <div class="how-step">
+            <span class="step-num">01</span>
+            <div class="step-content">
+              <h4>Discovery with on-ground users</h4>
+              <p>We sit with the people who will use the system every day — not just the managers who want the reports.</p>
+            </div>
+          </div>
+          <div class="how-step">
+            <span class="step-num">02</span>
+            <div class="step-content">
+              <h4>Prototypes at the BRD stage</h4>
+              <p>A clickable prototype ships with the requirements, so nobody sees the system for the first time at UAT.</p>
+            </div>
+          </div>
+          <div class="how-step">
+            <span class="step-num">03</span>
+            <div class="step-content">
+              <h4>Modular go-live in weeks</h4>
+              <p>Launch module by module and get value early, instead of waiting months for one big release.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <p class="approach-sub">After go-live</p>
+        <div class="how-steps" style="margin-top:24px;">
+          <div class="how-step">
+            <span class="step-num">04</span>
+            <div class="step-content">
+              <h4>Usage reporting</h4>
+              <p>Automated management reports on platform usage and business effectiveness — adoption you can see, not guess.</p>
+            </div>
+          </div>
+          <div class="how-step">
+            <span class="step-num">05</span>
+            <div class="step-content">
+              <h4>Helper bot</h4>
+              <p>An AI assistant that answers questions about <em>your</em> Salesforce setup and gets new joiners productive faster.</p>
+            </div>
+          </div>
+          <div class="how-step">
+            <span class="step-num">06</span>
+            <div class="step-content">
+              <h4>Continuous improvement</h4>
+              <p>A prioritised backlog and regular releases, with founders directly involved, so the CRM keeps pace with your business.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- SERVICES -->
 <section id="services" class="section">
@@ -689,7 +842,7 @@ footer {
     <div class="services-header">
       <div>
         <div class="section-kicker">Services</div>
-        <h2 class="section-title" style="margin-bottom:0;">Implement, enhance,<br>and scale on Salesforce.</h2>
+        <h2 class="section-title" style="margin-bottom:0;">Implement, enhance<br>and run Salesforce.</h2>
       </div>
       <a href="#contact" class="btn-primary">Start a conversation →</a>
     </div>
@@ -702,12 +855,29 @@ footer {
             <polyline points="10,26 18,10 26,26" fill="none" stroke="#B85C38" stroke-width="2.5" stroke-linejoin="miter"/>
           </svg>
         </div>
-        <h3>Salesforce Quick-Starts</h3>
-        <p>Fixed-scope deployments for Sales Cloud and Service Cloud — the right foundations for data, security, and adoption.</p>
+        <h3>Salesforce Implementation</h3>
+        <p>New builds and Quick-Starts that launch in weeks, set up right for data, security and adoption from day one.</p>
         <ul class="service-list">
-          <li>Sales Cloud: Leads → Pipeline → Forecasts</li>
-          <li>Service Cloud: Case Management & SLAs</li>
-          <li>Reports & Dashboards that matter</li>
+          <li>Sales, Service & Experience Cloud</li>
+          <li>CPQ, Field Service & OmniStudio</li>
+          <li>Industry Clouds and Marketing Cloud</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 36 36" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="8" fill="#F4F1EC"/>
+            <path d="M10 26 L18 10 L26 26" fill="none" stroke="#1E3358" stroke-width="2" stroke-linejoin="miter" opacity="0.3"/>
+            <polyline points="12,22 18,10 24,22" fill="none" stroke="#B85C38" stroke-width="2.5" stroke-linejoin="miter"/>
+          </svg>
+        </div>
+        <h3>AI Enablement</h3>
+        <p>Practical AI inside your CRM — agents, assistants and automation tied to a measurable business case.</p>
+        <ul class="service-list">
+          <li>Agentforce & Einstein</li>
+          <li>Data Cloud & predictive insights</li>
+          <li>Headless 360: Salesforce from Slack, Claude or any chatbot</li>
         </ul>
       </div>
 
@@ -722,29 +892,12 @@ footer {
             <line x1="25" y1="18" x2="28" y2="18" stroke="#B85C38" stroke-width="2.5"/>
           </svg>
         </div>
-        <h3>Managed Services</h3>
-        <p>Ongoing admin and enhancement support so your teams keep shipping. Monthly retainers aligned to outcomes.</p>
+        <h3>CRM Product Team</h3>
+        <p>We own your CRM after go-live — support, enhancements and a roadmap that keeps adoption climbing.</p>
         <ul class="service-list">
-          <li>Backlog & Release management</li>
-          <li>Automation & Data quality</li>
-          <li>User training & enablement</li>
-        </ul>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">
-          <svg viewBox="0 0 36 36" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect width="36" height="36" rx="8" fill="#F4F1EC"/>
-            <path d="M10 26 L18 10 L26 26" fill="none" stroke="#1E3358" stroke-width="2" stroke-linejoin="miter" opacity="0.3"/>
-            <polyline points="12,22 18,10 24,22" fill="none" stroke="#B85C38" stroke-width="2.5" stroke-linejoin="miter"/>
-          </svg>
-        </div>
-        <h3>AI-led CRM Enhancements</h3>
-        <p>Practical AI inside your CRM: routing, scoring, assistive workflows, and insights integrated with your stack.</p>
-        <ul class="service-list">
-          <li>Lead & Case scoring</li>
-          <li>Next-best-action & copilots</li>
-          <li>Forecast & churn signals</li>
+          <li>Support, enhancements & release management</li>
+          <li>Usage reporting & user adoption</li>
+          <li>Continuous improvement</li>
         </ul>
       </div>
 
@@ -756,15 +909,50 @@ footer {
             <path d="M9 28 C9 22 27 22 27 28" stroke="#B85C38" stroke-width="2.5" fill="none"/>
           </svg>
         </div>
-        <h3>Salesforce Talent</h3>
-        <p>Deploy Salesforce-trained admins and developers to accelerate your internal roadmap.</p>
+        <h3>Advisory</h3>
+        <p>Consulting-grade thinking before you commit budget — or when an existing org isn't delivering.</p>
         <ul class="service-list">
-          <li>Certified Admins & Developers</li>
-          <li>Flexible engagement models</li>
-          <li>Onsite / Remote staffing</li>
+          <li>CRM strategy & transformation roadmaps</li>
+          <li>Process mapping & redesign</li>
+          <li>Reviews of existing Salesforce setups</li>
         </ul>
       </div>
     </div>
+
+    <p class="services-note"><strong>Engineering depth underneath:</strong> Apex, Lightning Web Components, Flows, REST & SOAP integrations, data migration, security & sharing architecture, and CI/CD with Salesforce DX.</p>
+  </div>
+</section>
+
+<!-- AI IN ACTION -->
+<section id="ai" class="section">
+  <div class="section-inner">
+    <div class="section-kicker">AI in Action</div>
+    <h2 class="section-title">AI that does real work in your CRM.</h2>
+    <p class="section-lead" style="margin-bottom:0;">Not experiments — working solutions we demo live, each built around a clear business outcome.</p>
+
+    <div class="engagement-grid">
+      <div class="engagement-card">
+        <span class="engagement-tag">Agentforce</span>
+        <h3>Lead capture chatbot</h3>
+        <p>A natural conversation on your website that creates a Salesforce lead with the right details captured — and fewer drop-offs.</p>
+      </div>
+      <div class="engagement-card">
+        <span class="engagement-tag">Agentforce</span>
+        <h3>Customer self-service bot</h3>
+        <p>Customers ask about their dues, demand notices, construction progress or documents, and get answers straight from Salesforce.</p>
+      </div>
+      <div class="engagement-card">
+        <span class="engagement-tag">Einstein</span>
+        <h3>Zero data entry for reps</h3>
+        <p>Call recordings turn into lead updates — requirement, budget, rating and follow-up tasks — and reps know the customer before they dial.</p>
+      </div>
+      <div class="engagement-card">
+        <span class="engagement-tag">Headless 360</span>
+        <h3>Salesforce from anywhere</h3>
+        <p>Create and update leads, opportunities and orders, set up meetings and tasks, and plan sales from Slack, Claude or any chatbot.</p>
+      </div>
+    </div>
+    <div class="section-cta"><a href="#contact" class="btn-primary">Ask for a demo →</a></div>
   </div>
 </section>
 
@@ -772,19 +960,18 @@ footer {
 <section id="why" class="section" style="background:var(--navy);padding:96px 24px;">
   <div class="section-inner">
     <div class="section-kicker section-kicker--light">Why Stratex</div>
-    <h2 class="section-title" style="color:var(--white);max-width:540px;">The case for a trusted India delivery partner.</h2>
+    <h2 class="section-title" style="color:var(--white);max-width:760px;">Strategy × Execution.<br>That's the name. That's the promise.</h2>
 
     <div class="why-grid">
       <div class="why-card">
         <div class="why-card-icon">
           <svg viewBox="0 0 32 32" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="16" cy="16" r="13" stroke="#D4895A" stroke-width="1.5"/>
-            <ellipse cx="16" cy="16" rx="5" ry="13" stroke="#D4895A" stroke-width="1.5"/>
-            <line x1="3" y1="16" x2="29" y2="16" stroke="#D4895A" stroke-width="1.5"/>
+            <rect x="4" y="8" width="24" height="16" rx="3" stroke="#D4895A" stroke-width="1.5"/>
+            <path d="M10 16 L14 20 L22 12" stroke="#D4895A" stroke-width="1.5" fill="none"/>
           </svg>
         </div>
-        <h3>Global reach, India depth</h3>
-        <p>We work across time zones — UK, US, APAC, and the Middle East — with the cost-quality advantage of an India-based team that punches above its weight.</p>
+        <h3>Business first</h3>
+        <p>Business impact before technology. We do deep process discovery before we touch configuration or AI.</p>
       </div>
 
       <div class="why-card">
@@ -794,19 +981,8 @@ footer {
             <circle cx="16" cy="8" r="2.5" fill="#D4895A"/>
           </svg>
         </div>
-        <h3>Top-tier pedigree</h3>
-        <p>Our founders and leads have worked at BCG, Deloitte Digital, Tata Group, and Salesforce — bringing enterprise consulting and product management rigour to every engagement.</p>
-      </div>
-
-      <div class="why-card">
-        <div class="why-card-icon">
-          <svg viewBox="0 0 32 32" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="4" y="8" width="24" height="16" rx="3" stroke="#D4895A" stroke-width="1.5"/>
-            <path d="M10 16 L14 20 L22 12" stroke="#D4895A" stroke-width="1.5" fill="none"/>
-          </svg>
-        </div>
-        <h3>Outcome accountability</h3>
-        <p>We don't bill hours and disappear. Every engagement is tied to defined outcomes — KPIs, adoption targets, and measurable CRM impact.</p>
+        <h3>Founder-led</h3>
+        <p>Senior people stay involved end to end — from scoping and design to direct support after go-live.</p>
       </div>
 
       <div class="why-card">
@@ -819,20 +995,18 @@ footer {
             <path d="M20 18 L28 18 M24 14 L28 18 L24 22" stroke="#D4895A" stroke-width="1.5" fill="none"/>
           </svg>
         </div>
-        <h3>Product management roots</h3>
-        <p>Our team comes from product management backgrounds — we think in user stories, business cases, and roadmaps before we think in configuration. We're here to solve your business problem, not just implement technology.</p>
+        <h3>Consulting & product roots</h3>
+        <p>11+ years across BCG, Tata Group and Deloitte in strategy, product management and CRM transformation. We think in business cases and roadmaps before configuration.</p>
       </div>
 
       <div class="why-card">
         <div class="why-card-icon">
           <svg viewBox="0 0 32 32" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="10" cy="16" r="5" stroke="#D4895A" stroke-width="1.5"/>
-            <circle cx="22" cy="16" r="5" stroke="#D4895A" stroke-width="1.5"/>
-            <line x1="15" y1="16" x2="17" y2="16" stroke="#D4895A" stroke-width="1.5"/>
+            <path d="M16 4 L20 12 L28 13 L22 19 L24 28 L16 24 L8 28 L10 19 L4 13 L12 12 Z" stroke="#D4895A" stroke-width="1.5" fill="none"/>
           </svg>
         </div>
-        <h3>Ideal co-delivery partner</h3>
-        <p>ISVs and global SIs trust us to extend their delivery capacity — handling India implementations while they focus on their home markets.</p>
+        <h3>AI first</h3>
+        <p>AI across the value chain — in what we build for you, and in how we build it, from prototypes generated from requirements to AI-assisted testing.</p>
       </div>
 
       <div class="why-card">
@@ -842,50 +1016,129 @@ footer {
             <circle cx="26" cy="8" r="2" fill="#D4895A"/>
           </svg>
         </div>
-        <h3>English-first delivery</h3>
-        <p>All project communication, documentation, and stakeholder management is in English — no friction for international teams and clients.</p>
+        <h3>Outcome focused</h3>
+        <p>Success is measured by impact, not go-live — adoption, time saved, and the business numbers the CRM was meant to move.</p>
       </div>
 
       <div class="why-card">
         <div class="why-card-icon">
           <svg viewBox="0 0 32 32" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M16 4 L20 12 L28 13 L22 19 L24 28 L16 24 L8 28 L10 19 L4 13 L12 12 Z" stroke="#D4895A" stroke-width="1.5" fill="none"/>
+            <circle cx="16" cy="16" r="13" stroke="#D4895A" stroke-width="1.5"/>
+            <ellipse cx="16" cy="16" rx="5" ry="13" stroke="#D4895A" stroke-width="1.5"/>
+            <line x1="3" y1="16" x2="29" y2="16" stroke="#D4895A" stroke-width="1.5"/>
           </svg>
         </div>
-        <h3>AI-native from day one</h3>
-        <p>We embed AI into every delivery stream — from data quality and lead scoring to copilots and forecast intelligence — not as an add-on, but by default.</p>
+        <h3>Certified, global delivery</h3>
+        <p>16× Salesforce certified across Platform, Agentforce, Data Cloud and Marketing Cloud. English-first delivery across India, the Middle East, APAC, the UK and the US.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section id="industries" class="section">
+  <div class="section-inner">
+    <div class="section-kicker">Industries</div>
+    <h2 class="section-title">Deep in real estate.<br>Proven across sectors.</h2>
+
+    <div class="engagement-grid grid-3">
+      <div class="engagement-card card-feature">
+        <span class="engagement-tag">Featured</span>
+        <h3>Real Estate — lead to possession</h3>
+        <p>A complete Salesforce solution for developers, from the first enquiry to handover. Recent work includes a Dubai-based real estate company.</p>
+        <ul class="card-list">
+          <li>Pre-sales: leads from portals, ads, WhatsApp and call centre; scoring; site visits</li>
+          <li>Sales: inventory, quotations, offers, booking forms and broker management</li>
+          <li>Post-sales: payment milestones, demand notes, collections, documents and cases</li>
+          <li>Integrations: WhatsApp, SMS, email, cloud telephony, Tableau and Slack</li>
+        </ul>
+      </div>
+      <div class="engagement-card">
+        <span class="engagement-tag">BFSI</span>
+        <h3>Financial Services</h3>
+        <p>Lead, account and opportunity management, and agent portals.</p>
+      </div>
+      <div class="engagement-card">
+        <span class="engagement-tag">Education</span>
+        <h3>Education & EdTech</h3>
+        <p>Student recruitment, admissions tracking and alumni relations.</p>
+      </div>
+      <div class="engagement-card">
+        <span class="engagement-tag">B2B</span>
+        <h3>B2B & Manufacturing</h3>
+        <p>Customer journeys, support ticketing and operations — including an Agentforce bot for an Australian manufacturer.</p>
+      </div>
+      <div class="engagement-card">
+        <span class="engagement-tag">Also</span>
+        <h3>EV, SaaS & Services</h3>
+        <p>Lead qualification and automation for India's largest EV infrastructure player, plus SaaS and professional services clients.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section id="results" class="section">
+  <div class="section-inner">
+    <div class="section-kicker">Results</div>
+    <h2 class="section-title">Measured by impact, not go-live.</h2>
+
+    <div class="impact-grid">
+      <div class="impact-card">
+        <div class="impact-num">600×</div>
+        <h4>Faster lead connect</h4>
+        <p>First contact went from 30 minutes to 3 seconds, with real-time Facebook-to-Salesforce capture and round-robin allocation.</p>
+        <span class="impact-client">Real estate developer, India</span>
+      </div>
+      <div class="impact-card">
+        <div class="impact-num">Zero</div>
+        <h4>Leads dropped</h4>
+        <p>Automatic fallback routing means every enquiry reaches a rep, across all property teams.</p>
+        <span class="impact-client">Real estate developer, India</span>
+      </div>
+      <div class="impact-card">
+        <div class="impact-num">10 hrs</div>
+        <h4>Saved per rep, per week</h4>
+        <p>A WhatsApp chatbot in Salesforce qualifies, scores, assigns and enrols leads in webinars with no human touch.</p>
+        <span class="impact-client">India's largest EV infrastructure player</span>
+      </div>
+      <div class="impact-card">
+        <div class="impact-num">60%</div>
+        <h4>Fewer junk leads</h4>
+        <p>Sales now spends its time on genuine prospects, with 100% automated allocation.</p>
+        <span class="impact-client">India's largest EV infrastructure player</span>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ENGAGEMENT MODELS -->
-<section id="engagement" class="section">
+<section id="engagement" class="section" style="background:var(--sand);">
   <div class="section-inner">
     <div class="section-kicker">Engagement Models</div>
     <h2 class="section-title">Work with us your way.</h2>
-    <p class="section-lead" style="margin-bottom:0;">Whether you need a scoped project, ongoing support, or dedicated talent — we adapt to how you work.</p>
+    <p class="section-lead" style="margin-bottom:0;">Start small and prove value, or hand us the whole roadmap.</p>
 
     <div class="engagement-grid">
-      <div class="engagement-card">
+      <div class="engagement-card" style="background:var(--white);">
         <span class="engagement-tag">Fixed scope</span>
         <h3>Quick-Start Project</h3>
-        <p>A defined deliverable, fixed timeline, and clear price. Best for new Salesforce deployments or a bounded enhancement.</p>
+        <p>A defined scope, timeline and price, with modular go-lives. Best for a new Salesforce rollout or a bounded enhancement.</p>
       </div>
-      <div class="engagement-card">
+      <div class="engagement-card" style="background:var(--white);">
         <span class="engagement-tag">Ongoing</span>
-        <h3>Monthly Retainer</h3>
-        <p>Dedicated capacity each month for admin, development, and roadmap delivery. Scales up or down as you need.</p>
+        <h3>CRM Product Team</h3>
+        <p>A team that owns your CRM roadmap month to month — releases, usage reporting and continuous improvement.</p>
       </div>
-      <div class="engagement-card">
+      <div class="engagement-card" style="background:var(--white);">
         <span class="engagement-tag">Co-delivery</span>
         <h3>SI / ISV Partnership</h3>
-        <p>We extend your delivery capability for India implementations — white-label or co-branded, fully aligned to your standards.</p>
+        <p>We extend your delivery capacity — white-label or co-branded, aligned to your standards.</p>
       </div>
-      <div class="engagement-card">
-        <span class="engagement-tag">Staff aug</span>
+      <div class="engagement-card" style="background:var(--white);">
+        <span class="engagement-tag">Embedded</span>
         <h3>Embedded Talent</h3>
-        <p>Certified Salesforce admins and developers placed inside your team — onsite, hybrid, or remote.</p>
+        <p>Certified Salesforce admins and developers working inside your team — onsite, hybrid or remote.</p>
       </div>
     </div>
   </div>
@@ -895,8 +1148,8 @@ footer {
 <section id="contact" class="section">
   <div class="section-inner">
     <div class="section-kicker section-kicker--light">Contact</div>
-    <h2 class="section-title">Have a use-case in mind?</h2>
-    <p class="section-lead">Tell us what you're working on and we'll get back to you within one business day.</p>
+    <h2 class="section-title">Ready to execute?</h2>
+    <p class="section-lead">Tell us what you want your CRM to achieve. We'll get back to you within one business day.</p>
 
     <div class="contact-grid">
       <div>
@@ -908,7 +1161,7 @@ footer {
 
         <div class="contact-info-label">Email</div>
         <div class="contact-info-value">
-          <a href="mailto:support@stratex.co.in">support@stratex.co.in</a>
+          <a href="mailto:support@techstratex.com">support@techstratex.com</a>
         </div>
 
         <div style="margin-top:40px;padding-top:40px;border-top:1px solid rgba(255,255,255,0.08);">
@@ -950,10 +1203,10 @@ footer {
           <select id="interest" name="interest">
             <option value="">Select a service or model</option>
             <option>Quick-Start Project</option>
-            <option>Monthly Retainer</option>
+            <option>CRM Product Team</option>
             <option>SI / ISV Partnership</option>
             <option>Embedded Talent</option>
-            <option>AI Enhancements</option>
+            <option>AI Enablement / Demo</option>
             <option>General enquiry</option>
           </select>
         </div>
@@ -971,7 +1224,7 @@ footer {
 
 <!-- FOOTER -->
 <footer style="background:var(--navy);">
-  <span class="footer-copy">© 2025 Stratex Technologies LLP · Mumbai, India</span>
+  <span class="footer-copy">© 2026 Stratex Technologies LLP · Mumbai, India</span>
   <div class="footer-right">
     <a href="https://www.linkedin.com/company/stratex-technologies" target="_blank" rel="noopener" class="footer-social">
       <svg viewBox="0 0 20 20" width="14" height="14" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
@@ -1010,7 +1263,7 @@ async function handleSubmit(e) {
     btn.style.background = '#1F9D5C';
     form.reset();
   } catch (err) {
-    btn.textContent = 'Couldn\'t send — email support@stratex.co.in';
+    btn.textContent = 'Couldn\'t send — email support@techstratex.com';
     btn.style.background = '#B4412F';
     setTimeout(() => { btn.textContent = label; btn.style.background = ''; btn.disabled = false; }, 5000);
   }
